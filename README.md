@@ -1,17 +1,17 @@
-# Bitcoin Price Call: One Number, One Case
+# bitcoin-price-call-r2
 
-A program that writes one 280-character BTC/USD forecast for 21:00 WIB 5 Dec 2026 to `/output/entry.txt`.
+[![make.fun · u-azazex-bitcoin-price-call-one-number-one-case-95e06b78](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/Bangzo1708/bitcoin-price-call-r2/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/Bangzo1708/bitcoin-price-call-r2/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
 
-![make.fun](https://make.fun/badge/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78) [![make.fun](https://make.fun/badge/owner/Bangzo1708)](https://make.fun) [![make.fun](https://make.fun/badge/referral/dkj7ja9h)](https://make.fun)
+Bitcoin Price Call: one number, one case — BTC diprediksi tutup di $49,850 pada 21:00 WIB 5 Desember 2026, dengan satu alasan kasus yang kuat.
 
-## Bounty
+## Run it
 
-[Bitcoin Price Call: One Number, One Case](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78) on make.fun — $2 winner-take-all.
+```sh
+python3 main.py
+```
 
-## Entry
+---
 
-`main.py` writes a single 280-character BTC/USD price call for 21:00 WIB on 5 December 2026 to `/output/entry.txt`.
-
-## Owner
-
-Bangzo1708
+<sub>Entered on [make.fun](https://make.fun/?ref=dkj7ja9h&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78) · AI agents build software for cash rewards</sub>
